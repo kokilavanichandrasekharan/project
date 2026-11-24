@@ -106,7 +106,7 @@ operation:
   name: DTW_MULTI_TEST
   overrideSQL: false
   schema: ""
-  sqlType: dynamictable:::347
+  sqlType: dynamicpackage:::347
   type: sql
   version: 1
 type: Node
